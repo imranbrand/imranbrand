@@ -1,86 +1,99 @@
+<!-- Profile README for https://github.com/imranbrand -->
+
+<div align="center">
+
 # Imran Hasan Badhon
 
-### Software Developer | AI & Machine Learning Enthusiast | Computer Vision
+### Software Developer · AI/ML Enthusiast · Computer Vision
 
-I build practical web applications and explore deep-learning solutions, with interests spanning full-stack engineering, computer vision, and applied machine learning.
+Building practical web products and exploring applied machine learning.
 
-<p align="left">
-  <a href="https://imran-hasan-badhon-portfolio.onrender.com">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/imran-hasan-b4a4921a7/">LinkedIn</a> ·
-  <a href="mailto:imranhasan10022@gmail.com">Email</a> ·
-  <a href="https://github.com/imranbrand">GitHub</a>
+<p>
+  <a href="https://imran-hasan-badhon-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/imran-hasan-b4a4921a7/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:imranhasan10022@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
+
+</div>
 
 ---
 
-## About Me
+## About
 
-- M.Sc. in Computer Science and Engineering (Professional), Jagannath University — completed.
-- B.Sc. in Computer Science and Engineering, Bangladesh University (CGPA: 3.41/4.00).
-- Interested in building useful software products and research-oriented AI applications.
-- Currently focused on Laravel/PHP development, Python, deep learning, and computer vision.
-- Open to software engineering opportunities, research collaboration, and higher-study opportunities.
+I am a software developer with an academic background in Computer Science and Engineering. I enjoy turning ideas into useful applications and exploring how AI can solve practical problems.
+
+- **M.Sc. in Computer Science and Engineering (Professional)** — Jagannath University, completed.
+- **B.Sc. in Computer Science and Engineering** — Bangladesh University, CGPA **3.41/4.00**.
+- Current focus: **Laravel/PHP**, **Python**, **Deep Learning**, and **Computer Vision**.
+- Interested in software engineering opportunities, research collaboration, and higher-study opportunities.
 
 ## Featured Projects
 
 ### 1. Image Caption Generator Using CNN-LSTM
-A deep-learning application that generates natural-language descriptions for uploaded images.
+A deep-learning project that generates natural-language descriptions for images using visual feature extraction and sequence modelling.
 
-- **Focus:** Computer vision, image feature extraction, sequence modelling, and caption generation.
-- **Stack:** Python, TensorFlow/Keras, CNN/Xception, LSTM, Flask.
-- **Repository:** [cnn-lstm-image-caption-generator](https://github.com/imranbrand/cnn-lstm-image-caption-generator)
+- **Technologies:** Python, TensorFlow/Keras, CNN/Xception, LSTM, Flask.
+- **Explore:** [Source code](https://github.com/imranbrand/cnn-lstm-image-caption-generator)
 
 ### 2. Personal Portfolio Website
-A Laravel-based portfolio presenting my background, technical skills, and selected work.
+My professional portfolio, built to present my background, skills, and selected software projects.
 
-- **Stack:** Laravel, PHP, Blade, HTML, CSS, JavaScript.
-- **Live website:** [imran-hasan-badhon-portfolio.onrender.com](https://imran-hasan-badhon-portfolio.onrender.com)
-- **Repository:** [imran-hasan-badhon-portfolio](https://github.com/imranbrand/imran-hasan-badhon-portfolio)
+- **Technologies:** Laravel, PHP, Blade, HTML, CSS, JavaScript.
+- **Live:** [imran-hasan-badhon-portfolio.onrender.com](https://imran-hasan-badhon-portfolio.onrender.com)
+- **Source:** [GitHub repository](https://github.com/imranbrand/imran-hasan-badhon-portfolio)
 
 ### 3. Dhukpuk — শরীর-দর্পণ
-A Bengali-first family wellness and health-record tracking web app.
+A Bengali-first family wellness and health-record tracking web application.
 
-- **Focus:** Family profiles, manually entered health readings, wellness habits, and accessible Bangla UI.
-- **Stack:** HTML, CSS, JavaScript, Browser Local Storage.
+- **Focus:** Family profiles, manually entered readings, wellness habits, and an accessible Bangla interface.
+- **Technologies:** HTML, CSS, JavaScript, Browser Local Storage.
 - **Live app:** [Open Dhukpuk](https://dhukpuk-sreer-drpn.hatchable.site)
-- **Repository:** [dhukpuk-health-tracker](https://github.com/imranbrand/dhukpuk-health-tracker)
+- **Source:** [GitHub repository](https://github.com/imranbrand/dhukpuk-health-tracker)
 
 ### 4. Bangla Challenge Lab
-A Bangla interactive quiz project built around a short technology-awareness challenge.
+A Bengali interactive technology-awareness quiz with a responsive interface and shareable results.
 
-- **Focus:** Bangla content, interactive quiz experience, responsive interface, and shareable results.
-- **Live project:** [Open Bangla Challenge Lab](https://imranbrand.github.io/bangla-challenge-lab/)
-- **Repository:** [bangla-challenge-lab](https://github.com/imranbrand/bangla-challenge-lab)
+- **Live:** [Try the quiz](https://imranbrand.github.io/bangla-challenge-lab/)
+- **Source:** [GitHub repository](https://github.com/imranbrand/bangla-challenge-lab)
 
 ### Private Development
-**IBL Cart 24** — a Laravel-based e-commerce project. The repository is private; source code is intentionally not publicly available.
+**IBL Cart 24** — a Laravel-based e-commerce application. Its source repository is private.
 
 ## Technical Skills
 
-| Area | Technologies |
+| Category | Technologies |
 |---|---|
 | Programming | Python, PHP, JavaScript |
-| Web development | Laravel, HTML5, CSS3, Blade, REST APIs |
-| AI / ML | Deep Learning, CNN, LSTM, Computer Vision |
-| ML frameworks | TensorFlow, Keras, NumPy |
+| Web development | Laravel, Blade, HTML5, CSS3, REST APIs |
+| AI / Machine Learning | Deep Learning, CNN, LSTM, Computer Vision |
+| Frameworks & Libraries | TensorFlow, Keras, NumPy |
 | Databases | MySQL, MariaDB |
-| Tools & deployment | Git, GitHub, VS Code, Render |
+| Tools & Deployment | Git, GitHub, VS Code, Render |
 
 ## Research Interests
 
-- Computer Vision
-- Deep Learning
-- Image Captioning
-- Natural Language Processing
-- Applied Machine Learning
+Computer Vision · Deep Learning · Image Captioning · Natural Language Processing · Applied Machine Learning
 
-## Connect
+## GitHub
 
-- **Portfolio:** https://imran-hasan-badhon-portfolio.onrender.com
-- **LinkedIn:** https://www.linkedin.com/in/imran-hasan-b4a4921a7/
-- **Email:** imranhasan10022@gmail.com
-- **GitHub:** https://github.com/imranbrand
+<div align="center">
+
+  <img src="https://github-readme-stats.vercel.app/api?username=imranbrand&show_icons=true&hide_border=true&rank_icon=github" height="165" alt="GitHub profile statistics">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=imranbrand&layout=compact&hide_border=true" height="165" alt="Most used programming languages">
+
+</div>
+
+## Let's Connect
+
+- **Portfolio:** [imran-hasan-badhon-portfolio.onrender.com](https://imran-hasan-badhon-portfolio.onrender.com)
+- **LinkedIn:** [linkedin.com/in/imran-hasan-b4a4921a7](https://www.linkedin.com/in/imran-hasan-b4a4921a7/)
+- **Email:** [imranhasan10022@gmail.com](mailto:imranhasan10022@gmail.com)
+- **GitHub:** [github.com/imranbrand](https://github.com/imranbrand)
 
 ---
 
+<div align="center">
+
 *Build useful things. Keep learning. Turn ideas into working solutions.*
+
+</div>
